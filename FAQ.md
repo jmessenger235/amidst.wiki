@@ -1,3 +1,40 @@
+What is Amidst?
+---------------
+
+What Amidst **can** do for you:
+
+* generate an overview of a Minecraft world from a given seed and a given Minecraft version
+* display biome information
+* display slime chunks
+* display structures
+  * default world spawn
+  * strongholds
+  * desert temples
+  * jungle temples
+  * witch huts
+  * villages
+  * ocean monuments
+  * nether fortresses
+
+When the world is loaded from a Minecraft world file, Amidst **can** also:
+
+* display singleplayer and multiplayer player locations
+* load player skins
+* move players to another location, including the y-coordinate ([see how it works](https://github.com/toolbox4minecraft/amidst/blob/master/docs/how-can-i-move-a-player.md))
+
+What Amidst **cannot** do for you:
+
+* display changes to the world, that are made after the world generator was finished, this includes
+  * changes made by world editors like MCEdit
+  * changes made while loading the world in Minecraft
+* find individual blocks or mobs in the world like e.g.
+  * diamond ore
+  * cows
+  
+More features include:
+
+* saving an image of the map
+
 What are the System Requirements to run Amidst?
 -----------------------------------------------
 
