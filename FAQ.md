@@ -1,6 +1,8 @@
 What is Amidst?
 ---------------
 
+Amidst is a tool to display an overview of a Minecraft World, without actually creating it.
+
 What Amidst **can** do for you:
 
 * generate an overview of a Minecraft world from a given seed and a given Minecraft version
