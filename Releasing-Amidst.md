@@ -10,4 +10,4 @@ To release Amidst, follow these steps:
 * update the information about the release
   * add a meaningful title and text
   * make the release a pre-release, if necessary
-* update the document that is used by Amidst to inform the user about the new version, if it is not a pre-release
+* update the document that is used by Amidst to inform the user about the new version, if it is not a pre-release (Currently, only skiphs can do this, however we aim to change the location of the update document before the next release, so it can be changed by all collaborators.)
