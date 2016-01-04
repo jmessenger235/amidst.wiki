@@ -1,3 +1,9 @@
+What are the System Requirements to run Amidst?
+-----------------------------------------------
+
+* Operating System: Any
+* Java Version: at least Java 8
+
 Which Minecraft versions are supported?
 ---------------------------------------
 
