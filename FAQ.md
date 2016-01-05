@@ -67,14 +67,14 @@ What is my internet connection used for?
 How can I move a player?
 ------------------------
 
-You can move players in a world that was loaded from a Minecraft world file like so:
+If you load the world from a Minecraft save folder, you can change the player locations.
 
-* scroll to and right-click on the new player location, this opens a popup menu
-* select the player you want to move
-* enter the new y-coordinate
-* save player locations
+* Scroll the map to and right-click on the new player location, this opens a popup menu.
+* Select the player you want to move to the new location.
+* Enter the new player height (y-coordinate).
+* Save player locations.
 
-**WARNING: This will change the contents of the save folder, so there is a chance that the world gets corrupted. We try to minimize the risk by creating a backup of the changed file, before it is changed. If the backup fails, we will not write the changes. You can find the backup files in a sub folder of the world, named 'amidst_backup'. Especially, make sure to not have the world loaded in minecraft during this process.**
+**WARNING**: This will change the contents of the save folder, so there is a chance that the world gets corrupted. We try to minimize the risk by creating a backup of the changed file, before it is changed. If the backup fails, we will not write the changes. You can find the backup files in a sub folder of the world, named `amidst_backup`. Especially, make sure to not have the world loaded in Minecraft during this process.
 
 When I load a world file I am asked whether I want to load the Singleplayer or Multiplayer players. What does that mean?
 ---------------------------------------------------------------------------------------------------------------------------
