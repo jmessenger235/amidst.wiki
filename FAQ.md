@@ -74,7 +74,7 @@ If you load the world from a Minecraft save folder, you can change the player lo
 * Enter the new player height (y-coordinate).
 * Save player locations.
 
-**WARNING**: This will change the contents of the save folder, so there is a chance that the world gets corrupted. We try to minimize the risk by creating a backup of the changed file, before it is changed. If the backup fails, we will not write the changes. You can find the backup files in a sub folder of the world, named `amidst_backup`. Especially, make sure to not have the world loaded in Minecraft during this process.
+**WARNING**: This will change the contents of the save folder, so there is a chance that the world gets corrupted. We try to minimize the risk by creating a backup of the changed file, before it is changed. If the backup fails, we will not write the changes. You can find the backup files in a sub folder of the world, named `amidst/backup`. Especially, make sure to not have the world loaded in Minecraft during this process.
 
 When I load a world file I am asked whether I want to load the Singleplayer or Multiplayer players. What does that mean?
 ---------------------------------------------------------------------------------------------------------------------------
