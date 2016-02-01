@@ -93,3 +93,11 @@ If the `players` and the `playerdata` directory exist, we will simply ignore the
 ## How can I get in contact?
 
 Please have a look at [the README](https://github.com/toolbox4minecraft/amidst/blob/master/README.md). If that does not fit your intend please create a post in the minecraftforum thread. If you still want to get in contact, for example to submit confidential information, please mail to toolbox4minecraft+amidst@gmail.com
+
+## How can I report a bug?
+
+Before reporting a bug please try to find a solution for it in [the wiki](https://github.com/toolbox4minecraft/amidst/wiki) and [FAQ](https://github.com/toolbox4minecraft/amidst/wiki/FAQ). If you cannot find it there, please collect as many information as possible and [create a new issue](https://github.com/toolbox4minecraft/amidst/issues/new). Please include the following information:
+* the error message, if any
+* the used Minecraft version
+* the used Java version
+* the used operating system
