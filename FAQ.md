@@ -48,6 +48,11 @@ Which Minecraft versions are supported?
 
 We support Minecraft versions from 1.0 up to the latest snapshot. If you find an issue with a specific Minecraft version, [please report it](https://github.com/toolbox4minecraft/amidst/issues/new).
 
+Can I use Amidst with a modded Minecraft version?
+-------------------------------------------------
+
+In general, Amidst is not designed to support modded Minecraft versions. Especially, it cannot display biomes that are introduced by mods. However, if it is a mod that does not alter the biome generation, Amidst might just work fine with it. As always: Do this at your own risk. We consider all bug reports about modded Minecraft versions to be invalid.
+
 How can I run Amidst?
 -------------------------
 
