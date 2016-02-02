@@ -1,44 +1,43 @@
 ## What is Amidst?
 
-Amidst is a tool to display an overview of a Minecraft World, without actually creating it.
+Amidst is a tool to display an overview of a Minecraft world, without actually creating it.
 
-What Amidst **can** do for you:
+Amidst **can**:
 
-* generate an overview of a Minecraft world from a given seed and a given Minecraft version
+* generate an overview of a world from a given seed and Minecraft version
+* save an image of the map
 * display biome information
 * display slime chunks
-* display structures
-  * default world spawn
+* display end islands
+* display the following structures
+  * world spawn
   * strongholds
+  * villages
+  * witch huts
+  * jungle temples
   * desert temples
   * igloos
-  * jungle temples
-  * witch huts
-  * villages
   * abandoned mine shafts
   * ocean monuments
   * nether fortresses
   * end cities
 
-When the world is loaded from a Minecraft world file, Amidst **can** also:
+Amidst **can** also do the following, when a save game is loaded:
 
-* display singleplayer and multiplayer player locations
-* load player skins
+* read the world spawn
+* read and write singleplayer and multiplayer player locations
 * move players to another location, including the y-coordinate
+* load player names and skins
 
-What Amidst **cannot** do for you:
+Amidst **cannot**:
 
-* display changes to the world, that are made after the world generator was finished, this includes
+* display changes that were applied to a save game like
   * changes made by world editors like MCEdit
   * changes made while loading the world in Minecraft
-* find individual blocks or mobs in the world like e.g.
+* find individual blocks or mobs like
   * diamond ore
   * cows
-* find dungeons - chests on a mossy cobblestone floor, with a zombie, skeleton or spider spawner.
-  
-More features include:
-
-* saving an image of the map
+* find [dungeons](http://minecraft.gamepedia.com/Dungeon)
 
 ## What are the System Requirements to run Amidst?
 
