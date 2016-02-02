@@ -11,11 +11,14 @@ What Amidst **can** do for you:
   * default world spawn
   * strongholds
   * desert temples
+  * igloos
   * jungle temples
   * witch huts
   * villages
+  * abandoned mine shafts
   * ocean monuments
   * nether fortresses
+  * end cities
 
 When the world is loaded from a Minecraft world file, Amidst **can** also:
 
@@ -31,6 +34,7 @@ What Amidst **cannot** do for you:
 * find individual blocks or mobs in the world like e.g.
   * diamond ore
   * cows
+* find dungeons - chests on a mossy cobblestone floor, with a zombie, skeleton or spider spawner.
   
 More features include:
 
