@@ -1,44 +1,3 @@
-## What is Amidst?
-
-Amidst is a tool to display an overview of a Minecraft world, without actually creating it.
-
-Amidst **can**:
-
-* generate an overview of a world from a given seed and Minecraft version
-* save an image of the map
-* display biome information
-* display slime chunks
-* display end islands
-* display the following structures
-  * world spawn
-  * strongholds
-  * villages
-  * witch huts
-  * jungle temples
-  * desert temples
-  * igloos
-  * abandoned mine shafts
-  * ocean monuments
-  * nether fortresses
-  * end cities
-
-Amidst **can** also do the following, when a save game is loaded:
-
-* read the world spawn
-* read and write singleplayer and multiplayer player locations
-* move players to another location, including the y-coordinate
-* load player names and skins
-
-Amidst **cannot**:
-
-* display changes that were applied to a save game like
-  * changes made by world editors like MCEdit
-  * changes made while loading the world in Minecraft
-* find individual blocks or mobs like
-  * diamond ore
-  * cows
-* find [dungeons](http://minecraft.gamepedia.com/Dungeon)
-
 ## What are the System Requirements to run Amidst?
 
 * Operating System: Any
@@ -61,14 +20,6 @@ In general, Amidst is not designed to support modded Minecraft versions. Especia
 Most users should be able to start Amidst like any other application. However, if that does not work for some reason, here is the command to execute the jar file:
 
     java -jar <filename>
-
-## What is my internet connection used for?
-
-* Amidst will use web services provided by Mojang, e.g. to
-  * display information about Minecraft versions
-  * display information about players like the name or the skin
-* Amidst will check for updates on every start
-* Amidst will not track you with Google Analytics (this was the case up to version 3.7)
 
 ## How can I move a player?
 
