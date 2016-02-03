@@ -1,3 +1,5 @@
+# Amidst has found a new home
+
 ## What is Amidst?
 
 Amidst is a tool to display an overview of a Minecraft world, without actually creating it.
