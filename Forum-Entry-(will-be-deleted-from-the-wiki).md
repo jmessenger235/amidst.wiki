@@ -26,7 +26,7 @@ Amidst **can**:
 
 Amidst **can** also do the following, when a save game is loaded:
 
-* read the world spawn
+* read and display the world spawn
 * read and write singleplayer and multiplayer player locations
 * move players to another location, including the y-coordinate
 * load player names and skins
