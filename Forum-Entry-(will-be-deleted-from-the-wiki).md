@@ -42,7 +42,7 @@ Amidst **cannot**:
 
 ## Amidst has found a new home
 
-Since Skidoodle (aka @skiphs on Github) is to busy to maintain Amidst, it was moved to a new location. It has also found some new developers. One of them is DrFrankenstone (aka @Treer on Github) who is the developer of AmidstExporter.
+Since Skidoodle (aka @skiphs on Github) is to busy to maintain Amidst, it was moved to a new location. It has also found some new developers. One of them is DrFrankenstone (aka @Treer on Github) who is the developer of AmidstExporter. Skidoodle is still an owner of Amidst and agreed to moving the project.
 
 ### Links
 
