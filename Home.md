@@ -53,7 +53,9 @@ Here is a summary of the notable changes since Amidst v3.7, which is the last re
 * added menu entry goto spawn
 * added menu entry reload player locations
 * added menu entry how can i move a player?
+* added world type widget
 * debug widget prevented the user to enter the biome highlight mode
+* updated information in About window
 
 **Changes under the hood**
 * changed the update mechanism to work with the new project location
