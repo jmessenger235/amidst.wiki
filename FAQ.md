@@ -10,6 +10,15 @@ No. Amidst only supports the PC/Mac edition of Minecraft. It does not support th
 
 In general, Amidst is not designed to support modded Minecraft versions. Especially, it cannot display biomes that are introduced by mods. However, if it is a mod that does not alter the biome generation, Amidst might just work fine with it. As always: Do this at your own risk. We consider all bug reports about modded Minecraft versions to be invalid.
 
+## How can I run Amidst?
+
+To run Amidst, you directly executed the Amidst jar file. You do **not** need to insert it into the Minecraft jar file, like it is the case for many other mods. If you need more control, you can use the [Command Line Interface](https://github.com/toolbox4minecraft/amidst/wiki/Command-Line-Interface).
+
+### What are the System Requirements to run Amidst?
+
+* Operating System: Any
+* Java Version: at least Java 8
+
 ## What is all the information in the window title?
 
 The window title contains the following information:
@@ -36,17 +45,6 @@ The recognised Minecraft version depends on information that is taken from the a
 We use the recognised version to determine which Amidst features should be activated, e.g. the used mineshaft algorithm. We do this, because it allows Amidst to be executed only from the jar file, without knowing the Minecraft version.
 
 However, the algorithm to extract the recognised Minecraft version from the Minecraft game code is not as good as it should be. This means, some actually different Minecraft versions are mapped to the same recognised Minecraft version. For example, the versions 1.8.9, 1.8.8, 1.8.7, 1.8.6, 1.8.5 and 1.8.4 are all mapped to the recognised Minecraft version 1.8.9. This means, we cannot enable or disable Amidst features for one of the given versions, but only for all of them.
-
-## How can I run Amidst?
-
-Most users should be able to start Amidst like any other application. However, if that does not work for some reason, here is the command to execute the jar file:
-
-    java -jar <filename>
-
-### What are the System Requirements to run Amidst?
-
-* Operating System: Any
-* Java Version: at least Java 8
 
 ## How can I move a player?
 
