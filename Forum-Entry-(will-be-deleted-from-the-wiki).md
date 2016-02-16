@@ -8,6 +8,7 @@ Amidst **can**:
 
 * generate an overview of a world from a given seed and Minecraft version
 * save an image of the map
+* use a save game
 * display biome information
 * display slime chunks
 * display end islands
