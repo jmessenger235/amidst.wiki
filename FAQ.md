@@ -2,14 +2,14 @@
 
 We support Minecraft versions from 1.0 up to the latest snapshot. If you find an issue with a specific Minecraft version, [please report it](https://github.com/toolbox4minecraft/amidst/issues/new).
 
-### Can I use Amidst with the Windows 10, Console or Pocket Edition of Minecraft?
+### Can I use Amidst with the Windows 10, Xbox, Playstation or Pocket Edition of Minecraft?
 
-No. Amidst only supports the PC/Mac edition of Minecraft. It does not support the Windows 10, Xbox, Playstation and Pocket Edition.
+No. Amidst only supports the PC/Mac edition of Minecraft.
 
 ### Can I use Amidst with a modded Minecraft version?
 
 In general, Amidst is not designed to support modded Minecraft versions. Especially, it cannot display biomes that are introduced by mods. However, if it is a mod that does not alter the biome generation, Amidst might just work fine with it. As always: Do this at your own risk. We consider all bug reports about modded Minecraft versions to be invalid.
-
+ 
 ## How can I run Amidst?
 
 To run Amidst, you directly executed the Amidst jar file. You do **not** need to insert it into the Minecraft jar file, like it is the case for many other mods. If you need more control, you can use the [Command Line Interface](https://github.com/toolbox4minecraft/amidst/wiki/Command-Line-Interface).
@@ -45,6 +45,21 @@ The recognised Minecraft version depends on information that is taken from the a
 We use the recognised version to determine which Amidst features should be activated, e.g. the used mineshaft algorithm. We do this, because it allows Amidst to be executed only from the jar file, without knowing the Minecraft version.
 
 However, the algorithm to extract the recognised Minecraft version from the Minecraft game code is not as good as it should be. This means, some actually different Minecraft versions are mapped to the same recognised Minecraft version. For example, the versions 1.8.9, 1.8.8, 1.8.7, 1.8.6, 1.8.5 and 1.8.4 are all mapped to the recognised Minecraft version 1.8.9. This means, we cannot enable or disable Amidst features for one of the given versions, but only for all of them.
+
+## What is the history of Amidst?
+
+Amidst was originally developed by Skidoodle aka skiphs. It started as a [Stronghold Finder](http://www.minecraftforum.net/forums/archive/forum-1-8-update-discussion/938993-easily-finding-strongholds). Later on, skiphs decided to add more features and to [publish the source code](https://github.com/skiphs/AMIDST) using an open source license. Also, a readily compiled version was provided and a [second minecraftforum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1262200-v3-7-amidst-strongholds-village-biome-etc-finder) was created.
+
+There is also a statement by skiphs about [the history of Amidst](https://github.com/skiphs/AMIDST/issues/45#issuecomment-54536224). Basically, there have been four iterations:
+
+1. the Stronghold Finder
+2. small area of the map with coordinates
+3. infinite scrolling
+4. complete rewrite called Amidst
+
+After the development in the main repository slowed down, DrFrankenstone aka Treer started to maintain a fork, called [AmidstExporter](https://github.com/Treer/AmidstExporter). He added support for many new features.
+
+After a while, Amidst underwent a huge refactoring. The merging of the iteration three code with the iteration four code was finished, new features were added and many features of AmidstExporter were ported back to Amidst. During this process, Amidst was moved to this repository to enable easier collaboration of multiple developers.
 
 ## How can I get in contact?
 
