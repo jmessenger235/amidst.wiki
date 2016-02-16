@@ -51,12 +51,6 @@ Since Skidoodle (aka @skiphs on Github) is to busy to maintain Amidst, it was mo
 * [Directly Contact the Developers](https://github.com/toolbox4minecraft/amidst/wiki/FAQ#how-can-i-get-in-contact)
 * [License Text](https://github.com/toolbox4minecraft/amidst/blob/master/LICENSE.txt)
 
-### Link Archive
-
-* [Old Project Page](https://github.com/skiphs/AMIDST)
-* [Old Thread in the minecraftforum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1262200-v3-7-amidst-strongholds-village-biome-etc-finder)
-* [Project Page of AmidstExporter](https://github.com/Treer/AmidstExporter)
-
 ## What is my internet connection used for?
 
 * Amidst **will** use web services provided by Mojang, e.g. to
