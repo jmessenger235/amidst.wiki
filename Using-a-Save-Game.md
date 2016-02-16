@@ -43,7 +43,7 @@ Each Minecraft save game directory has three different locations to store player
 | Singleplayer since 1.7.6  | X |   | X |
 | Multiplayer since 1.7.6   |   |   | X |
 
-We can see the following:
+The `level.dat` file contains the Singleplayer player information, while the `players` and `playerdata` directories contain the Multiplayer player information. The difference between both directories is, that the `players` directory contains the player information by name and the `playerdata` directory by uuid. We can see the following:
 
 * If the save game was never loaded as a Singleplayer World, there is no player information in the `level.dat` file.
 * If the save game was never loaded by a Minecraft version before 1.7.6, there is no player information in the `players` directory.
