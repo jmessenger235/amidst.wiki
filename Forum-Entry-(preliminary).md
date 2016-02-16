@@ -1,3 +1,7 @@
+This will be removed from the wiki.
+
+---
+
 # Amidst has found a new home
 
 ## What is Amidst?
