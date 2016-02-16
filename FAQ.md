@@ -14,7 +14,11 @@ In general, Amidst is not designed to support modded Minecraft versions. Especia
 
 To run Amidst, you directly executed the Amidst jar file. You do **not** need to insert it into the Minecraft jar file, like it is the case for many other mods. If you need more control, you can use the [Command Line Interface](https://github.com/toolbox4minecraft/amidst/wiki/Command-Line-Interface).
 
-### What are the System Requirements to run Amidst?
+### Do I need to install Minecraft?
+
+Yes. Even though Amidst is **not** integrated into the Minecraft jar file like other mods, it uses the local Minecraft installation. Thus, you need to create a profile in the Minecraft launcher which executes the Minecraft version you want to use with Amidst. Also, you need to run this Minecraft profile at least once to make sure all required files are downloaded by the Minecraft launcher.
+
+### What are the System Requirements?
 
 * Operating System: Any
 * Java Version: at least Java 8
