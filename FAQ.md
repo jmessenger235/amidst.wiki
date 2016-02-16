@@ -102,4 +102,6 @@ After a while, Amidst underwent a huge refactoring. The merging of the iteration
 
 ## How can I get in contact?
 
-Please have a look at [the README](https://github.com/toolbox4minecraft/amidst/blob/master/README.md). If that does not fit your intend please create a post in the minecraftforum thread. If you still want to get in contact, for example to submit confidential information, please mail to toolbox4minecraft+amidst@gmail.com
+Most of the time, one of the sections in [Supporting the Development](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development) will match your intent. If it does, please follow the instructions provided there. However, there are a few reasons to directly and privately contact the developers, for example to submit crash reports containing information that should not be published. If this matches your intent, here is the projects mail address:
+
+toolbox4minecraft+amidst@gmail.com
