@@ -23,6 +23,19 @@ Yes. Even though Amidst is **not** integrated into the Minecraft jar file like o
 * Operating System: Any
 * Java Version: at least Java 8
 
+### So, how exactly can I run Amidst?
+
+Follow these steps:
+
+1. Install Java - at least Java 8
+2. Install Minecraft
+3. Create a profile in the Minecraft launcher with the Minecraft version you want Amidst to use. Make sure to create a new profile for this instead of using the default profile.
+4. Start the profile, so you see at least the Minecraft title screen.
+5. Download Amidst
+6. Execute Amidst
+7. Select the profile you just created
+8. You can now render maps
+
 ## What is all the information in the window title?
 
 The window title contains the following information:
