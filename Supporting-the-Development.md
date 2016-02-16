@@ -26,7 +26,7 @@ If you want to write code for Amidst, please get in contact by creating [a new i
 
 * The third option is to implement tests to ensure the already existing source code works as expected.
 
-When you start making changes, please do it in a separate branch and create a pull request from it. Travis CI will tell you, whether your changes pass the build process. In general, we use the [Github Flow](https://guides.github.com/introduction/flow/) for all contributions.
+When you start making changes, please do it in a separate branch and create a pull request from it. Travis CI will tell you, whether your changes pass the build process. In general, we use the [Github Flow](https://guides.github.com/introduction/flow/) for all contributions. Also, we use the Eclipse code formatter to have some kind of common code format.
 
 ### Creating graphics
 
