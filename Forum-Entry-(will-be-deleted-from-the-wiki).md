@@ -24,13 +24,6 @@ Amidst **can**:
   * nether fortresses
   * end cities
 
-Amidst **can** also do the following, when a save game is loaded:
-
-* read and display the world spawn
-* read and write singleplayer and multiplayer player locations
-* move players to another location, including the y-coordinate
-* load player names and skins
-
 Amidst **cannot**:
 
 * display changes that were applied to a save game like
