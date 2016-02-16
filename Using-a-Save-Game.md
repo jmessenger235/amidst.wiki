@@ -1,4 +1,4 @@
-You can load a save game by selecting the menu entry `File` > `Open save game ...`.
+You can load a save game by selecting the menu entry `File` > `Open save game ...`
 
 ## What information is read from the save game?
 
