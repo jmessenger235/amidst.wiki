@@ -18,9 +18,7 @@ We currently aim to find and fix as many bugs as possible, to be able to create 
 Release notes for the stable v4.0 release (will be removed from the wiki)
 -------------------------------------------------------------------------
 
-We added version recognition for many minecraft versions, including the Minecraft 1.9 snapshots. We also started to merge the fork AmidstExporter by @Treer aka DrFrankenstone back into Amidst. This is still a work in progress, however we aim to completely merge them eventually.
-
-Here is a summary of the notable changes since Amidst v3.7, which is the last release by @skiphs. For more detailed information have a look at #1 and the releases notes for the beta versions.
+This is a summary of the notable changes since Amidst v3.7, which is the last release in [the old repository](https://github.com/skiphs/AMIDST). For more detailed information have a look at #1 and the releases notes for the v4.0 beta versions.
 
 **New features displayed in the world**
 * igloos
@@ -34,7 +32,7 @@ Here is a summary of the notable changes since Amidst v3.7, which is the last re
 * fixed nether fortress locations
 * fixed player locations for the nether
 * renamed the biome "Sky" to "The End"
-* the world spawn is now read from the save directory
+* the world spawn is now read from the save game
 
 **Player loading, moving and saving**
 * improved workflow for player moving
@@ -43,17 +41,17 @@ Here is a summary of the notable changes since Amidst v3.7, which is the last re
 * added support for the `playerdata` directory, which is how players are stored since Minecraft 1.7.6 (saving and loading)
 * added implementation of another web-service to request player names and skins by uuid
 * added implementation of another web-service to request player uuids by name
-* reworked how world files are recognised as single- or multiplayer
+* reworked how save games are recognised as single- or multiplayer
 
 **GUI**
 * reworked menu structure
-* fixed and added keyboard shortcuts and Mnemonics
+* reworked keyboard shortcuts and Mnemonics
 * added scale widget
+* added world type widget
 * added menu entry switch profile
 * added menu entry goto spawn
 * added menu entry reload player locations
-* added menu entry how can i move a player?
-* added world type widget
+* added menu entry how can I move a player?
 * debug widget prevented the user to enter the biome highlight mode
 * updated information in About window
 
