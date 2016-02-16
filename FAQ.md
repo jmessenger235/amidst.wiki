@@ -87,7 +87,7 @@ This is a consequence of Amidst being unable to generate the exact same structur
 
 ## What is the history of Amidst?
 
-Amidst was originally developed by Skidoodle aka skiphs. It started as a [Stronghold Finder](http://www.minecraftforum.net/forums/archive/forum-1-8-update-discussion/938993-easily-finding-strongholds). Later on, skiphs decided to add more features and to [publish the source code](https://github.com/skiphs/AMIDST) using an open source license. Also, a readily compiled version was provided and a [second minecraftforum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1262200-v3-7-amidst-strongholds-village-biome-etc-finder) was created.
+Amidst was originally developed by Skidoodle aka skiphs. It started as a [Stronghold Finder](http://www.minecraftforum.net/forums/archive/forum-1-8-update-discussion/938993-easily-finding-strongholds). Later on, skiphs decided to add more features and to [publish the source code](https://github.com/skiphs/AMIDST) using an open source license. Also, a readily compiled version was provided and [a wiki](https://github.com/skiphs/AMIDST/wiki) as well as a [second minecraftforum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1262200-v3-7-amidst-strongholds-village-biome-etc-finder) was created.
 
 There is also a statement by skiphs about [the history of Amidst](https://github.com/skiphs/AMIDST/issues/45#issuecomment-54536224). Basically, there have been four iterations:
 
