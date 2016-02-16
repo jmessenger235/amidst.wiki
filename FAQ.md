@@ -62,7 +62,7 @@ Amidst uses the following steps to generate the map:
 
 ### Which stages of the Minecraft world generator are used?
 
-The Minecraft world generator has several stages. Amidst uses only the stage which generates the rough shape of the biomes as a 2D map. However, there are more stages, like the terrain generation, which are also used for the generation of structures. Amidst does not use those additional stages to keep the rendering very quick. 
+The Minecraft world generator has several stages. Amidst uses only the stage which generates the rough shape of the biomes as a 2D map. However, there are more stages like the terrain generator, which is also used by the structure generator. Amidst does not use those additional stages to keep the rendering as quick as it is.
 
 ### Why are the structures displayed by Amidst incorrect?
 
@@ -70,7 +70,7 @@ This is a consequence of Amidst not using all stages of the Minecraft world gene
 
 ### Why does Amidst not display Dungeons?
 
-This is a consequence of Amidst being unable to generate the exact same structures as the Minecraft world generator, as described above. Especially, the generation of Dungeons is strongly dependent on the later stages of the Minecraft world generator. Thus, Amidst is unable to display correct Dungeon locations with a high probability. To prevent confusion, we made the decision to omit Dungeons from the map.
+This is a consequence of Amidst being unable to generate the exact same structures as the Minecraft world generator, as described above. Especially, the Dungeon generator strongly depends on later stages of the Minecraft world generator. Thus, Amidst is unable to display correct Dungeon locations with a high probability. To prevent confusion, we made the decision to omit the Dungeons generator from Amidst.
 
 ## What is the history of Amidst?
 
