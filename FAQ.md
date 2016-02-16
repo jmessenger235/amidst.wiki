@@ -50,6 +50,18 @@ We use the recognised version to determine which Amidst features should be activ
 
 However, the algorithm to extract the recognised Minecraft version from the Minecraft game code is not as good as it should be. This means, some actually different Minecraft versions are mapped to the same recognised Minecraft version. For example, the versions 1.8.9, 1.8.8, 1.8.7, 1.8.6, 1.8.5 and 1.8.4 are all mapped to the recognised Minecraft version 1.8.9. This means, we cannot enable or disable Amidst features for one of the given versions, but only for all of them.
 
+## How does Amidst work?
+
+Amidst uses the following steps to generate the map:
+
+1. First, a specific set of class files is identified in the given Minecraft jar file. It uses a heuristic to do this: While the name of the class files might change between Minecraft versions, there are some characteristics to uniquely identify the required classes.
+
+2. Once the correct classes are identified, Amidst uses Java's reflection mechanism to directly use the biome generator that is implemented in the Minecraft source code.
+
+3. Finally, the **probable** position of a given set of structures is calculated.
+
+Since Amidst only determines the rough shapes of the biomes, it **cannot** always tell the correct structure positions. This is because the structure generation algorithm as it is implemented by Mojang uses information from later stages of the biome generation mechanism. These information are not used by Amidst to keep the rendering as quick as it is.
+
 ## What is the history of Amidst?
 
 Amidst was originally developed by Skidoodle aka skiphs. It started as a [Stronghold Finder](http://www.minecraftforum.net/forums/archive/forum-1-8-update-discussion/938993-easily-finding-strongholds). Later on, skiphs decided to add more features and to [publish the source code](https://github.com/skiphs/AMIDST) using an open source license. Also, a readily compiled version was provided and a [second minecraftforum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1262200-v3-7-amidst-strongholds-village-biome-etc-finder) was created.
