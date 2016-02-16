@@ -1,22 +1,16 @@
-Current State of Amidst
------------------------
+## Roadmap
 
-Amidst moved from [the old main repository](https://github.com/skiphs/AMIDST) by @skiphs to this repository for the following reasons:
+### Amidst v4.0
 
-* there was more than one main developer
-* the organization has better permission management
+We currently aim for the stable version Amidst v4.0. It contains support for many Minecraft 1.9 features and most of the features of AmidstExporter. It will be released as soon as Minecraft 1.9 is release.
 
-Admist experienced many changes since the last release (3.7). Thus, we will probably need several pre-releases and testers before the next stable release. However, it contains several new features and bug fixes, which are not included in the original AMIDST. Also, it works with the Minecraft 1.9 shapshots.
+### Amidst v4.1
 
-We plan to integrate [the fork AmidstExporter](https://github.com/Treer/AmidstExporter) by @Treer back into Amidst. However, there might be more releases of AmidstExporter, before we are able to finish the merge, to make the new features of it available for the users.
+Since we are not ready to include all features of [AmidstExporter](https://github.com/Treer/AmidstExporter) in Amidst v4.0, we plan to release another stable version Amidst v4.1, which includes all features of AmidstExporter.
 
-Roadmap
--------
+The advantage of merging the tools is that it allows the users to use all functionality of both tools without installing both of them. Also, it reduces the development overhead.
 
-We currently aim to find and fix as many bugs as possible, to be able to create a new stable release. Also, we aim to integrate AmidstExporter back into Amidst, so users can use all features of Amidst and AmidstExporter without installing two different tools. As soon as the new stable version is released, we will put references to this repository to the minecraft forum thread, the old main repository by skiphs and the repository of AmidstExporter. Afterwards, we will be able to add new features again.
-
-Release notes for the stable v4.0 release (will be removed from the wiki)
--------------------------------------------------------------------------
+## Release notes for the stable v4.0 release (will be removed from the wiki)
 
 This is a summary of the notable changes since Amidst v3.7, which is the last release in [the old repository](https://github.com/skiphs/AMIDST). For more detailed information have a look at #1 and the releases notes for the v4.0 beta versions.
 
