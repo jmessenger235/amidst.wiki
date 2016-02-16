@@ -10,4 +10,4 @@ By default, this feature is disabled. To activate it, create a directory named `
 
 ### Warning
 
-This feature is quite unstable. This means the syntax might change and it might even be removed in the future if it gets in the way of other features. You might want to use the biome highlighter instead, which can be activated by the button at the bottom right on the map.
+This feature is quite unstable. This means the syntax might change and it might even be removed in the future if it gets in the way of other features. You might want to use the [Biome Highlighter](https://github.com/toolbox4minecraft/amidst/wiki/Biome-Highlighter) instead.
