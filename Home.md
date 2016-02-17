@@ -1,5 +1,3 @@
-## Structured Table of contents
-
 * [[FAQ]]
 
 ### Feature Documentation
