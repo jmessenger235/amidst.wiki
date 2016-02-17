@@ -47,12 +47,11 @@ Since Skidoodle (aka @skiphs on Github) is to busy to maintain Amidst, it was mo
 * [Download](https://github.com/toolbox4minecraft/amidst/releases)
 * [FAQ](https://github.com/toolbox4minecraft/amidst/wiki/FAQ)
 * [Wiki](https://github.com/toolbox4minecraft/amidst/wiki)
-* [Report a Bug](https://github.com/toolbox4minecraft/amidst/wiki/FAQ#how-can-i-report-a-bug) - please report bugs, so we can fix them
-* [Request a Feature](https://github.com/toolbox4minecraft/amidst/issues/new)
-* Thread in the minecraftforum
+* [Reporting a Bug](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development#reporting-a-bug) - please report bugs, so we can fix them
+* [Requesting a Feature](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development#requesting-a-feature)
+* Thread in the minecraftforum - still to come
 * [Project Page](https://github.com/toolbox4minecraft/amidst)
-* [Getting Involved](https://github.com/toolbox4minecraft/amidst/wiki/Getting-Involved)
-* [Directly Contact the Developers](https://github.com/toolbox4minecraft/amidst/wiki/FAQ#how-can-i-get-in-contact)
+* [Supporting the Development](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development)
 * [License Text](https://github.com/toolbox4minecraft/amidst/blob/master/LICENSE.txt)
 
 ## What is my internet connection used for?
