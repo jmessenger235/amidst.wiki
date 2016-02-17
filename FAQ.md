@@ -1,6 +1,6 @@
 ## Which Minecraft versions are supported?
 
-We support Minecraft versions from 1.0 up to the latest snapshot. If you find an issue with a specific Minecraft version, [please report it](https://github.com/toolbox4minecraft/amidst/issues/new).
+We support Minecraft versions from 1.0 up to the latest snapshot. If you find an issue with a specific Minecraft version, [please report it](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development#reporting-a-bug).
 
 ### Can I use Amidst with the Windows 10, Xbox, Playstation or Pocket Edition of Minecraft?
 
