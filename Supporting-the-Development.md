@@ -2,7 +2,7 @@ There are many ways to support the development of Amidst.
 
 ### Reporting a Bug
 
-The easiest but very important way is to report bugs. To do this, create [a new issue](https://github.com/toolbox4minecraft/amidst/issues/new) and provide as much information as you possibly can, including:
+To report a bug, create [a new issue](https://github.com/toolbox4minecraft/amidst/issues/new) and provide as much information as you possibly can, including:
 
 * the used operating system and version
 * the used Java version
