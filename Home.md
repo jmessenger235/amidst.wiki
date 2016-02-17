@@ -3,10 +3,12 @@
 ### Feature Documentation
 
 * [[Using a Save Game]]
-* [[Seed History File]]
 * [[Biome Highlighter]]
-* [[Biome Profiles]]
-* [[Command Line Interface]]
+
+* **Secret features** — not all of Amidst's features can be discovered through the GUI, here are some extra features you might not know about:
+    * [[Seed History File]]
+    * [[Biome Profiles]]
+    * [[Command Line Interface]]
 
 ### Information for Contributors
 * [[Supporting the Development]]
