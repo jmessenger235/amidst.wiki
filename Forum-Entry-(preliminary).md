@@ -10,7 +10,7 @@ Amidst is a tool to display an overview of a Minecraft world, without actually c
 
 Amidst **can**:
 
-* generate an overview of a world from a given seed and Minecraft version
+* render an overview of a world from a given seed and Minecraft version
 * save an image of the map
 * use a save game
 * display biome information
