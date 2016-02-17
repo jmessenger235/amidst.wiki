@@ -64,9 +64,9 @@ Since Skidoodle (aka @skiphs on Github) is to busy to maintain Amidst, it was mo
 
 ## Legal Information
 
-Amidst is not owned by or related to Mojang in any way.
-
-Amidst comes with ABSOLUTELY NO WARRANTY. It is free and open source software, licensed under the GPLv3.
+* Amidst is **not** owned by or related to Mojang in any way.
+* Amidst comes with **absolutely no warranty**.
+* Amidst is free and open source software, licensed under the GPLv3.
 
 ## Screenshots
 
