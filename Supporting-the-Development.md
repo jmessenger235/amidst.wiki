@@ -36,7 +36,7 @@ Besides having a good working program, it is nice to have a good looking program
 
 If you are an active contributor and you are interested to become a collaborator, please request it by creating [a new issue](https://github.com/toolbox4minecraft/amidst/issues/new). A collaborator has direct write access to the repository which enables easier development with multiple developers.
 
-### Intellectual Property Rights of contributions
+### Intellectual Property Rights of Contributions
 
 Before you make a contribution, please make sure you are allowed to do so. This means, you need to be authorized to make the contribution by the legal entity that is holding the intellectual property rights for your contribution. The easiest way to achieve this is to simply create the contribution completely on your own.
 
