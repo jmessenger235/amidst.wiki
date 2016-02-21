@@ -89,3 +89,9 @@ These screenshots are created from the seed 24922 using Amidst v4.0 and the Mine
 ### Slime Chunks
 
 ![Slime Chunks](https://raw.githubusercontent.com/wiki/toolbox4minecraft/amidst/screenshots/screenshot_default_24922_slime.png)
+
+---
+
+# Forum Thread for Seeds
+
+replace me
