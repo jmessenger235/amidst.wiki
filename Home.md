@@ -1,9 +1,13 @@
+## Knowledge
+
 * [[FAQ]]
+* [[Biome Color Table]]
 
 ## Feature Documentation
 
 * [[Using a Save Game]]
 * [[Biome Highlighter]]
+* [[Debug Widget]]
 
 ### Secret Features
 
