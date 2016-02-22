@@ -1,3 +1,29 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Which Minecraft versions are supported?](#which-minecraft-versions-are-supported)
+  - [Can I use Amidst with the Windows 10, Xbox, Playstation or Pocket Edition of Minecraft?](#can-i-use-amidst-with-the-windows-10-xbox-playstation-or-pocket-edition-of-minecraft)
+  - [Can I use Amidst with a modded Minecraft version?](#can-i-use-amidst-with-a-modded-minecraft-version)
+- [How can I run Amidst?](#how-can-i-run-amidst)
+  - [Do I need to install Minecraft?](#do-i-need-to-install-minecraft)
+  - [What are the System Requirements?](#what-are-the-system-requirements)
+  - [So, how exactly can I run Amidst?](#so-how-exactly-can-i-run-amidst)
+- [What is all the information in the window title?](#what-is-all-the-information-in-the-window-title)
+  - [What is the difference between the Minecraft version and launcher profile?](#what-is-the-difference-between-the-minecraft-version-and-launcher-profile)
+  - [What is the difference between the selected and the recognised Minecraft version?](#what-is-the-difference-between-the-selected-and-the-recognised-minecraft-version)
+  - [Why do you extract the recognised Minecraft version from the jar file?](#why-do-you-extract-the-recognised-minecraft-version-from-the-jar-file)
+- [How does Amidst work?](#how-does-amidst-work)
+  - [Which stages of the Minecraft world generator are used?](#which-stages-of-the-minecraft-world-generator-are-used)
+  - [Why are the structures displayed by Amidst incorrect?](#why-are-the-structures-displayed-by-amidst-incorrect)
+  - [Why does Amidst not display Dungeons?](#why-does-amidst-not-display-dungeons)
+- [What is the history of Amidst?](#what-is-the-history-of-amidst)
+- [How can I get in contact?](#how-can-i-get-in-contact)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
+
 ## Which Minecraft versions are supported?
 
 We support Minecraft versions from beta 1.8 up to the latest snapshot. If you find an issue with a specific Minecraft version, [please report it](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development#reporting-a-bug).
