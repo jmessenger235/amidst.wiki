@@ -1,5 +1,7 @@
 You can customize which color is used by Amidst to render a biome. You can do this by using biome profiles. A biome profile is a file that specifies a color for each biome that is known to Amidst.
 
+[These are the default colors for Biomes](Biome Color Table)
+
 ### Syntax
 
 [This is the default biome profile](https://github.com/toolbox4minecraft/amidst/blob/master/biome/default.json) and [this is a second example](https://github.com/toolbox4minecraft/amidst/blob/master/biome/test.json). As you can see, a biome profile has a name and a color map. The name is used to refer to the biome profile in the GUI while the color map contains the actual colors that are used to render the map. Each biome is mapped to an [RGB color](https://en.wikipedia.org/wiki/RGB_color_model).
