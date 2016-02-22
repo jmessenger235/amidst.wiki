@@ -1,6 +1,6 @@
 You can customize which color is used by Amidst to render a biome. You can do this by using biome profiles. A biome profile is a file that specifies a color for each biome that is known to Amidst.
 
-[These are the default colors for Biomes](Biome Color Table)
+[These are the default biome colors used by Amidst](Biome Color Table).
 
 ### Syntax
 
