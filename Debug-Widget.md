@@ -15,4 +15,4 @@ You can now see the Debug Widget in the bottom right of the main window.
 
 This is an example. Note, that the displayed information might change over time.
 
-![Debug Widget](screenshots/screenshot_default_6776187605889054969_debug-widget.png)
+![Debug Widget](screenshots/screenshot_default_24922_debug.png)
