@@ -49,7 +49,7 @@ Amidst was moved to a new location, since Skidoodle aka skiphs is to busy to mai
 * [Wiki](https://github.com/toolbox4minecraft/amidst/wiki)
 * [Reporting a Bug](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development#reporting-a-bug) - please report bugs, so we can fix them
 * [Requesting a Feature](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development#requesting-a-feature)
-* Thread in the minecraftforum - still to come
+* [Thread in the minecraftforum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/2626547-amidst-has-found-a-new-home)
 * [Project Page](https://github.com/toolbox4minecraft/amidst)
 * [Supporting the Development](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development)
 * [License Text](https://github.com/toolbox4minecraft/amidst/blob/master/LICENSE.txt)
