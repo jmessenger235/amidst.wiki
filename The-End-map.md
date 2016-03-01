@@ -17,7 +17,7 @@ Unfortunately the miniature islands aren't determined by the world's seed - they
 So the End map shows a miniature island pattern to indicate the areas where they can be found, rather than showing actual positions.
 
 
-##Why are all the islands circular?
+##Why does the map show the islands as circles?
 
 The End map gives a good idea of the location and shape of the large land masses, but not their coastlines.
 
