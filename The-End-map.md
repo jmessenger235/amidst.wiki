@@ -2,7 +2,7 @@
 
 Until I get some hard data, I'll estimate there's something like an 85% probability of a city being located where a "Likely End City" is marked, but perhaps only a 10% probably where the Possible End Cities are marked.
 
-Amidst doesn't fully generate the Minecraft terrain, instead it shows a map outlining where and how Minecraft will generate terrain.
+Amidst doesn't fully generate the Minecraft terrain, instead it shows a map outlining where and how Minecraft will generate the terrain.
 
 The End map shows all the locations where an End city might be located, but the landscape must reach a certain height for an End city to form, so without fully generating the terrain Amidst can't know for certain if the landscape will support a city.
 
