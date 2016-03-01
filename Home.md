@@ -8,6 +8,7 @@
 * [[Using a Save Game]]
 * [[Biome Highlighter]]
 * [[Debug Widget]]
+* [[The End map]]
 
 ### Secret Features
 
