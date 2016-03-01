@@ -15,3 +15,8 @@ Unfortunately the miniature islands aren't determined by the world's seed - they
 ![the end rocky shore](https://cloud.githubusercontent.com/assets/6390507/12377647/db1061d6-bd78-11e5-808d-16c7b62b215b.jpg)
 
 So the End map shows a miniature island pattern to indicate the areas where they can be found, rather than showing actual positions.
+
+
+##Why are all the islands circular?
+
+The End map is showing the "cores" of the large End islands, in reality the island coastlines won't be perfectly round and may even join together to bridge multiple cores into one giant island.
