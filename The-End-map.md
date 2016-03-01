@@ -8,7 +8,7 @@ The End map shows all the locations where an End city might be located, but the 
 
 However, Amidst still has a pretty good idea of whether the landscape will support a city, thus "Likely End Cities" vs. "Possible End Cities".
 
-## Why are the miniature islands shown in a grid pattern?
+## Why are the miniature islands displayed in a grid pattern?
 
 Unfortunately the miniature islands aren't determined by the world's seed - they depend on which parts of the End you have visited, and in which order. For example, approaching the same location from different directions leads to this: 
 
@@ -21,4 +21,4 @@ So the End map shows a miniature island pattern to indicate the areas where they
 
 The End map gives a good idea of the location and shape of the large land masses, but not their coastlines.
 
-The End map is showing the "cores" of the large End islands, in reality the island coastlines won't be perfectly round and may even join together to bridge multiple cores together into one giant island.
+The map is showing the "cores" of the large End islands, in reality the island coastlines won't be perfectly round and may even join together to bridge multiple cores together into one giant island.
