@@ -32,4 +32,4 @@ This will place the exe file under `target/<filename>.exe`.
 
 ### Building with Travis CI
 
-Travis CI will execute the steps under **Building the jar file** for the regular build. It will also create the wrappers for Mac OS X and Windows when it create a new release.
+Travis CI will execute the steps under **Building the jar file** for the regular build. It will also create the wrappers for Mac OS X and Windows when it creates a new release.
