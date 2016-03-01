@@ -40,11 +40,11 @@ Please note, that Optifine is considered a mod. Even though it does not alter th
  
 ## How can I run Amidst?
 
-To run Amidst, you directly executed the Amidst jar file. You do **not** need to insert it into the Minecraft jar file, like it is the case for many other mods. If you need more control, you can use the [Command Line Interface](https://github.com/toolbox4minecraft/amidst/wiki/Command-Line-Interface).
+To run Amidst, you directly execute the Amidst jar file. You do **not** need to insert it into the Minecraft jar file, like it is the case for many other mods. Please note that there is also an exe file for Windows users as well as a zip file for OS X users. However, these should behave exactly the same way as the jar file. If you need more control, you can use the [Command Line Interface](https://github.com/toolbox4minecraft/amidst/wiki/Command-Line-Interface).
 
 ### Do I need to install Minecraft?
 
-Yes. Even though Amidst is **not** integrated into the Minecraft jar file like other mods, it uses the local Minecraft installation. Thus, you need to create a profile in the Minecraft launcher which executes the Minecraft version you want to use with Amidst. Also, you need to run this Minecraft profile at least once to make sure all required files are downloaded by the Minecraft launcher.
+Yes. Even though Amidst is **not** integrated into the Minecraft jar file like other mods, it uses the local Minecraft installation. Thus, you need to create an **unmodded** profile in the Minecraft launcher which executes the Minecraft version you want to use with Amidst. Also, you need to run this Minecraft profile at least once to make sure all required files are downloaded by the Minecraft launcher.
 
 ### What are the System Requirements?
 
@@ -57,7 +57,7 @@ Follow these steps:
 
 1. Install Java - at least Java 8
 2. Install Minecraft
-3. Create a profile in the Minecraft launcher with the Minecraft version you want Amidst to use. Make sure to create a new profile for this instead of using the default profile.
+3. Create an unmodded profile in the Minecraft launcher with the Minecraft version you want to use with Amidst.
 4. Start the profile, so you see at least the Minecraft title screen.
 5. Download Amidst
 6. Execute Amidst
@@ -115,7 +115,7 @@ This is a consequence of Amidst being unable to generate the exact same structur
 
 ## What is the history of Amidst?
 
-Amidst was originally developed by Skidoodle aka skiphs. It started as a [Stronghold Finder](http://www.minecraftforum.net/forums/archive/forum-1-8-update-discussion/938993-easily-finding-strongholds). Later on, skiphs decided to add more features and to [publish the source code](https://github.com/skiphs/AMIDST) using an open source license. Also, a readily compiled version was provided and [a wiki](https://github.com/skiphs/AMIDST/wiki) as well as a [second minecraftforum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1262200-v3-7-amidst-strongholds-village-biome-etc-finder) was created.
+Amidst was originally developed by Skidoodle aka skiphs. It started as a [Stronghold Finder](http://www.minecraftforum.net/forums/archive/forum-1-8-update-discussion/938993-easily-finding-strongholds). Later on, skiphs decided to add more features and to publish the source code using an open source license. First, it was published on [Bitbucket](https://bitbucket.org/skiphs/amidst), but later it was moved to [Github](https://github.com/skiphs/AMIDST). Also, a readily compiled version was provided and [a wiki](https://github.com/skiphs/AMIDST/wiki) as well as a [second minecraftforum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/1262200-v3-7-amidst-strongholds-village-biome-etc-finder) was created.
 
 There is also a statement by skiphs about [the history of Amidst](https://github.com/skiphs/AMIDST/issues/45#issuecomment-54536224). Basically, there have been four iterations:
 
