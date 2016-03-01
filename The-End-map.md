@@ -1,4 +1,4 @@
-When Amidst is started using a Minecraft 1.9 profile, a map of The End is availavble from the Layers menu.
+When Amidst is started using a Minecraft 1.9 profile, a map of The End is available from the Layers menu.
 
 
 ## What are "Likely" and "Possible" End cities?
