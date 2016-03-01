@@ -25,4 +25,4 @@ So the End map shows a miniature island pattern to indicate the areas where they
 
 The End map gives a good idea of the location and shape of the large land masses, but not their coastlines.
 
-The map is showing the "cores" of the large End islands, in reality the island coastlines won't be perfectly round and may even join together to bridge multiple cores together into one giant island.
+The map is showing the "cores" of the large End islands, in reality the island coastlines [won't be perfectly round and may even join together](https://i.imgur.com/eseak8o.png) to bridge multiple cores together into one giant island.
