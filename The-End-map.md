@@ -1,3 +1,6 @@
+When Amidst is started using a Minecraft 1.9 profile, a map of The End is availavble from the Layers menu.
+
+
 ## What are "Likely" and "Possible" End cities?
 
 Until I get some hard data, I'll estimate there's something like an 85% probability of a city being located where a "Likely End City" is marked, but perhaps only a 10% probably where the Possible End Cities are marked.
