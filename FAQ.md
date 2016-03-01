@@ -35,6 +35,8 @@ No. Amidst only supports the PC/Mac edition of Minecraft.
 ### Can I use Amidst with a modded Minecraft version?
 
 In general, Amidst is not designed to support modded Minecraft versions. Especially, it cannot display biomes that are introduced by mods. However, if it is a mod that does not modify the biome generator, Amidst might just work fine with it. As always: Do this at your own risk. We consider all bug reports about modded Minecraft versions as invalid.
+
+Please note, that Optifine is considered a mod. Even though it does not alter the biome generator, it prevents Amidst to use the modded Minecraft profile. Please select an unmodded Minecraft profile.
  
 ## How can I run Amidst?
 
