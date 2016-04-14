@@ -6,17 +6,17 @@ You can use the seed history file to log all seeds displayed by Amidst.
 
 ### How can I use it?
 
-By default, this feature is disabled. You can activate it by placing a file named `history.txt` next to the Amidst jar file. You can customize the location of this file using the [Command Line Interface](https://github.com/toolbox4minecraft/amidst/wiki/Command-Line-Interface) Amidst will then use this file as seed history file. You might need to restart Amidst.
+By default, this feature is disabled. You can activate it by placing a file named `history.txt` in the same folder as the Amidst jar or exe file. You can customize the location of this file using the [Command Line Interface](https://github.com/toolbox4minecraft/amidst/wiki/Command-Line-Interface) Amidst will then use this file as a seed history file. You will probably need to restart Amidst.
 
 ### Format
 
 Amidst writes a single line per seed. The line has the following format:
 
-    recognised version name, timestamp, seed as long, seed text
+    recognized version name, timestamp, seed as a long integer, seed text
 
 If the seed does not have a seed text, the following format is used:
 
-    recognised version name, timestamp, seed as long
+    recognized version name, timestamp, seed as a long integer
 
 Note, that there is no comma at the end to prevent confusion with the empty seed text "".
 
