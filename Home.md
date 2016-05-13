@@ -10,7 +10,7 @@
 * [[Debug Widget]]
 * [[The End map]]
 
-### Secret Features
+## Secret Features
 
 Not all of Amidst's features can be discovered through the GUI. Here are some extra features you might not know about:
 
