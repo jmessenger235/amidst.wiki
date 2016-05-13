@@ -18,7 +18,7 @@ This is a string value and it is the name of the search. It defaults to "Unnamed
 This is a long parameter. It is to specify the seed that amidst should start searching at. If you leave this unchanged when you stop and then restart a search, the same seeds will be searched. This parameter is not required. If you do not provide it, amidst will choose each seed it checks at random.
 
 #### Biome Filter Settings
-This is an array of filters, each filter must at least the required criteria from the list below.
+This is an array of filters, each filter must at least the required criteria from the list below. You do not need to specify any biome filters, but if left unspecified, the search will not look for any biome filters.
 
     distance
 This parameter specifies the maximum distance that from 0,0 that this filter will look for any of the specified biomes. This value must be evenly divisible by 512. This value is required.
@@ -33,6 +33,7 @@ This is the name of the group this filter is part of. This is used to help ident
 This is the score that is summed and added to the log if the filter matches. The default value is zero. Meaning that the filter must match in order for a seed to be considered to match the search. This value is not required.
 
 #### Structure Filter Settings
+This is an array of filters, each filter must at least the required criteria from the list below. You do not need to specify any structure filters, but if left unspecified, the search will not look for any structures.
     distance
 This parameter specifies the maximum distance that from 0,0 that this filter will look for the specified structure. This value must be evenly divisible by 512. This value is required.
 
